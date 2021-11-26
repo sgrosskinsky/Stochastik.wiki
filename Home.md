@@ -17,4 +17,5 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 **Future**
 * [Fridays for Future - Public Climate School](https://publicclimateschool.de/)
 * [Captain Future](https://de.wikipedia.org/wiki/Captain_Future), auf [Youtube](https://www.youtube.com/watch?v=5gvFzWjJY7I)
-* Vortrag [Klimarekorde - Alles nur Zufall?](files/Klimarekorde.pdf)
+* Vortrag [Klimarekorde - Alles nur Zufall?](../blob/main/Klimarekorde.pdf)
+https://github.com/sgrosskinsky/Stochastik/blob/main/Klimarekorde.pdf
