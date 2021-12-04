@@ -1,3 +1,7 @@
+## Video zum 2.12.
+Ersatz für Vorlesung, bitte beide Videos vor der nächsten Vorlesung am Dienstag anschauen!
+* Wiederholung zu erzeugenden Funktionen: https://uni-augsburg.zoom.us/rec/share/Yh3F0t8YCJ7GjkCAHFc3GRguvWoIIdZa6Iw8ApdmAzZElad67G7YU217oBQApQE.rcNCzLFzxLvs8Vyp
+
 ## Bachelor:
 * 22.11. https://uni-augsburg.zoom.us/rec/share/PaFQkgNlDHHDCxjj3HDg4W3MN1Uo3gd-z0UNH81FRZgjTR1Z0KLusBQDmznKLPvd.cxSs-0MSRzeOWuz7 (Bild schlecht)
 * 30.11. https://uni-augsburg.zoom.us/rec/share/51VEUFwNDwXRe3xNgnub8u4EUgmhWyZkOHM1R9uxYJNMnR81IY1nCgz6gA79YMfB.KqFzH20nUAcQFoHk
