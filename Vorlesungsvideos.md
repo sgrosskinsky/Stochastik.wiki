@@ -1,5 +1,5 @@
-## Video zum 2.12.
-Ersatz für Vorlesung, bitte beide Videos vor der nächsten Vorlesung am Dienstag anschauen!
+### Video zum 2.12.
+Ersatz für die Vorlesung, bitte beide Videos **vor **der nächsten Vorlesung am Dienstag anschauen, und dann Fragen stellen!
 * Wiederholung zu erzeugenden Funktionen: https://uni-augsburg.zoom.us/rec/share/Yh3F0t8YCJ7GjkCAHFc3GRguvWoIIdZa6Iw8ApdmAzZElad67G7YU217oBQApQE.rcNCzLFzxLvs8Vyp
 
 ## Bachelor:
