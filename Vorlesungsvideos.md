@@ -2,7 +2,7 @@
 Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am Dienstag anschauen, und dann Fragen stellen!
 * Wiederholung zu erzeugenden Funktionen: https://uni-augsburg.zoom.us/rec/share/Yh3F0t8YCJ7GjkCAHFc3GRguvWoIIdZa6Iw8ApdmAzZElad67G7YU217oBQApQE.rcNCzLFzxLvs8Vyp
 * Kapitel 6.1, Konvergenzbegriffe: https://uni-augsburg.zoom.us/rec/share/bX72cWHMMJZOVMVCKqFbfEhJHG3G8MsWlxIk1fUPNx7T-NvtIbAbHZ4t9ANAODaB.w0ECEJaLQWsY3yYA
-* Notizen zu den Vorlesungen
+* [Notizen zu den Vorlesungen](../../Notizen.pdf)
 
 ## Bachelor:
 * 22.11. https://uni-augsburg.zoom.us/rec/share/PaFQkgNlDHHDCxjj3HDg4W3MN1Uo3gd-z0UNH81FRZgjTR1Z0KLusBQDmznKLPvd.cxSs-0MSRzeOWuz7 (Bild schlecht)
