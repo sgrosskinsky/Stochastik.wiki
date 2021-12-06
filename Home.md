@@ -18,3 +18,6 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 * [Fridays for Future - Public Climate School](https://publicclimateschool.de/)
 * [Captain Future](https://de.wikipedia.org/wiki/Captain_Future), auf [Youtube](https://www.youtube.com/watch?v=5gvFzWjJY7I)
 * Vortrag [Klimarekorde - Alles nur Zufall?](../blob/main/Klimarekorde.pdf)
+
+**GGZ und ZGS**
+* [90 Jahre Lindeberg-Methode](https://www.ruhr-uni-bochum.de/imperia/md/content/stochastik/lindeberg.pdf) von Peter Eichelsbacher und Matthias Löwe
