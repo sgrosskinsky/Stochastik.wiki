@@ -7,6 +7,7 @@ Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am
 ## Bachelor:
 * 22.11. https://uni-augsburg.zoom.us/rec/share/PaFQkgNlDHHDCxjj3HDg4W3MN1Uo3gd-z0UNH81FRZgjTR1Z0KLusBQDmznKLPvd.cxSs-0MSRzeOWuz7 (Bild schlecht)
 * 30.11. https://uni-augsburg.zoom.us/rec/share/51VEUFwNDwXRe3xNgnub8u4EUgmhWyZkOHM1R9uxYJNMnR81IY1nCgz6gA79YMfB.KqFzH20nUAcQFoHk
+* 07.12. https://uni-augsburg.zoom.us/rec/share/fYDkGgujDxIzlaGjL9QcKRIsx_pJVLC9R1kke5uRTSIsMa5_9XUULiHNlnIc81N4.xSRIfkCnsJXHk6Un
 
 ## Lehramt:
 * 22.11. https://uni-augsburg.zoom.us/rec/share/wFlyGojugt36-28IGfk9aKCskDCi9XH7AaUR47RIPVmo2VVBAQp4wEVWOqWS9hgk.HFuqX-EWKUS-pEyp (Ton und Bild? schlecht)
