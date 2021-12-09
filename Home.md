@@ -21,3 +21,4 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 
 **GGZ und ZGS**
 * [90 Jahre Lindeberg-Methode](https://www.ruhr-uni-bochum.de/imperia/md/content/stochastik/lindeberg.pdf) von Peter Eichelsbacher und Matthias Löwe
+* [Applet zum zentralen Grenzwertsatz](http://195.134.76.37/applets/AppletCentralLimit/Appl_CentralLimit2.html)
