@@ -1,3 +1,6 @@
+### Zoom Fragestunde
+* 14.01. https://uni-augsburg.zoom.us/rec/share/ed4i7L-28S9fOnQEb9egmD76-KCL0AL6ejinv8V7KHAQ5GnxHA7tpepNW7NiozDf.9T2nMtqbJKsWFzJw
+
 ### Video zum 2.12.
 Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am Dienstag anschauen, und dann Fragen stellen!
 * Wiederholung zu erzeugenden Funktionen: https://uni-augsburg.zoom.us/rec/share/Yh3F0t8YCJ7GjkCAHFc3GRguvWoIIdZa6Iw8ApdmAzZElad67G7YU217oBQApQE.rcNCzLFzxLvs8Vyp
