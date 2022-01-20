@@ -18,6 +18,7 @@ Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am
 * 11.01. https://uni-augsburg.zoom.us/rec/share/QE962IYGELPDXxz5TtCfaTIG9HJ8QAZ2MEki9LA0iBYQkINb38hRxYEtKUvQ4dvZ.lu784p99dmFMmEYz
 * 13.01. https://uni-augsburg.zoom.us/rec/share/nWWL0DI9MsOECc8ni5VdxghzL08ZEV-l52-6dV7_Phl28JMOUD4x4pUdGlNMloEP.K8F_0xGQ9hSNyQ-X
 * 18.01. https://uni-augsburg.zoom.us/rec/share/NnllvkFPAK0her10mfVzPFdCKFwVLNV4fBJy8zgZ1rmr8pbWmkIbyiQcLNBszHSe.ugs5ca17396NZ4ai
+* 20.01. https://uni-augsburg.zoom.us/rec/share/JNCUm60Yvj9dQnmnOisj0Xlzz86OWPj3ZnKeuUoZKDfY0VxPxYtYWUNtcqL1zj7O.gw0DkxhkREQZnDcj
 
 ## Lehramt:
 * 22.11. https://uni-augsburg.zoom.us/rec/share/wFlyGojugt36-28IGfk9aKCskDCi9XH7AaUR47RIPVmo2VVBAQp4wEVWOqWS9hgk.HFuqX-EWKUS-pEyp (Ton und Bild? schlecht)
@@ -30,3 +31,4 @@ Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am
 * 11.01. https://uni-augsburg.zoom.us/rec/share/PYb6Nm_dvP8m-Fsr2_G5AlrLIWKx12lmvdD1b9pmYpwQYVIPAbYeAgSBoen_qtSo.i_B2A8ylMpcjKmUE
 * 13.01. https://uni-augsburg.zoom.us/rec/share/6VeNQzQeM4WPXGdTt_ZlL6uER7Dthxx1QGqg-5L120XJb3suPhvS8r4QFrM0B155.JJfmXcjZbusM60Qr
 * 18.01. https://uni-augsburg.zoom.us/rec/share/95Ve2IZk1UWhQNc5tvXdwR3B-0xLlLx855lx3yU7eiM5UWJXtQGljM0CigwnDnmA.2AOWWA6Koa6cxJp6
+* 20.01. Habe leider in der ersten Hälfte vergessen die Kamera anzuschalten, in der Mitte des Videos können sie die komplette Tafel aus der ersten Hälfte sehen.
