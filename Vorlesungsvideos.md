@@ -34,3 +34,4 @@ Ersatz für die Vorlesung, bitte beide Videos **vor** der nächsten Vorlesung am
 * 18.01. https://uni-augsburg.zoom.us/rec/share/95Ve2IZk1UWhQNc5tvXdwR3B-0xLlLx855lx3yU7eiM5UWJXtQGljM0CigwnDnmA.2AOWWA6Koa6cxJp6
 * 20.01. https://uni-augsburg.zoom.us/rec/share/GfD31b1FOjNDQueZOxmRpOvbayU6Kwk6srkYzcTTMOEt0jCqcgzQHq-xn3AuSVP6.XtoGRyhCJYapSZpm
 Habe leider in der ersten Hälfte vergessen die Kamera anzuschalten, in der Mitte des Videos (ca. 51:22) können sie die komplette Tafel aus der ersten Hälfte sehen.
+* 25.01. https://uni-augsburg.zoom.us/rec/share/vRKhdxywdaY0nJf6XEXUv0DPfK2SzxoxNMJaBl8VQ7k8MH4uAXiOy_WPSuly6mVy.QG1SHIpxhY8mnQW0
