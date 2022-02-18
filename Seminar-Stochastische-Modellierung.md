@@ -4,10 +4,10 @@
 
 ### Themen
 **Biologische Modelle**
-* Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
-* Kondensation in Kingman's Model [DM13, K78]
-* Branching Prozesse und Populationswachstum [L17, Kapitel 6]
-* Logistische Wachstumsprozesse [L17, Kapitel 11]
+1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
+2. Kondensation in Kingman's Model [DM13, K78]
+3. Branching Prozesse und Populationswachstum [L17, Kapitel 6]
+4. Logistische Wachstumsprozesse [L17, Kapitel 11]
 
 * Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]
 * Statistik von Extremen [S06, Kapitel 1.8], [Klima]
