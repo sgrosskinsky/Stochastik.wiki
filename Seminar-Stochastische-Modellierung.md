@@ -19,12 +19,12 @@
 9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
 10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
 11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]  
-11. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
+12. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
 
 **Mathematische Konzepte**  
-12. Große Abweichungen [H00, Kapitel I und II]  
-13. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
-14. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
+13. Große Abweichungen [H00, Kapitel I und II]  
+14. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
+15. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
 
 ### Literatur/Quellen
 **Allgemein/Mathematisch**  
