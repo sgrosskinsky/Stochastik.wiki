@@ -3,22 +3,25 @@
 ### Notizen aus der Vorbesprechung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
 
 ### Themen
-**Biologische Modelle**
+**Modelle aus der Biologie**
 1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
 2. Kondensation in Kingman's Model [DM13, K78]
 3. Branching Prozesse und Populationswachstum [L17, Kapitel 6]
 4. Logistische Wachstumsprozesse [L17, Kapitel 11]
 
-* Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]
-* Statistik von Extremen [S06, Kapitel 1.8], [Klima]
-* Polya Urnenmodelle [TBC]
+**Modelle aus der Ökonomie/Sozialwissenschaft**
+5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]
+6. Statistik von Extremen [S06, Kapitel 1.8], [Klima]
+7. Polya Urnenmodelle [TBC]
 
-* Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]
-* Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]
-* Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]
-* Grosse Abweichungen [TBC]
+**Modelle mit allgemeinen Anwendungsbereichen**
+8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]
+9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]
+10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]
 
-* Simulation mit Python, C(++), Matlab [L17]
+**Mathematische Konzepte**
+11. Grosse Abweichungen [TBC]
+12. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]
 
 ### Literatur/Quellen
 **Allgemein**
