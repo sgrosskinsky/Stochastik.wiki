@@ -1,4 +1,4 @@
-### Beschreibung (pdf)
+### Beschreibung ([pdf](Seminar zur Stochastik.pdf))
 
 ### Themen
 * Anwendungen der stochastischen Modellierung, z.B. in der Ökonomie
