@@ -1,6 +1,5 @@
 ### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik.pdf))
 
-### Themen
 * Anwendungen der stochastischen Modellierung, z.B. in der Ökonomie
 (Wohlstandsverteilung, Wettbewerbsprozesse), Biologie (Wachstums- und
 Verzweigungsprozesse), Physik (Transportprozesse, Perkolation in zufälligen Medien)
@@ -9,6 +8,15 @@ oder den Sozialwissenschaften (Verkehrsdynamik, soziale Netzwerke)
 Simulationen, Power-Law Verteilungen, Phasenübergänge, Multiskalenmodelle
 * Mathematische Grundlagen, z.B. Beschreibung von Markovprozessen durch
 Halbgruppen und Generatoren, Modelle von Zufallsgraphe
+
+### Themen
+* Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
+* Kondensation in Kingman's Model [DM13, K78]
+* Branching Prozesse und Populationswachstum [L17, Kapitel 6]
+* Logistische Wachstumsprozesse [L17, Kapitel 11]
+* Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]
+* Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]
+* Percolation: [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]
 
 ### Literatur/Quellen
 **Allgemein**
@@ -32,6 +40,9 @@ Halbgruppen und Generatoren, Modelle von Zufallsgraphe
 [EE] [Ergodicity Economics](https://ergodicityeconomics.com/) 
 
 [GRW] [Geometric Random Walk Model](https://people.duke.edu/~rnau/411georw.htm)
+
+[Klima] [Klimarekorde - Alles nur Zufall?](https://github.com/sgrosskinsky/Stochastik/blob/main/Klimarekorde.pdf)
+
 **Percolation**
 
 [G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
