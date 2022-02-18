@@ -1,4 +1,4 @@
-### Beschreibung ([pdf](Seminar zur Stochastik.pdf))
+### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik.pdf))
 
 ### Themen
 * Anwendungen der stochastischen Modellierung, z.B. in der Ökonomie
