@@ -18,8 +18,8 @@
 8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
 9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
 10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
-11. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]
-12. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]
+11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]  
+11. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
 
 **Mathematische Konzepte**  
 12. Große Abweichungen [H00, Kapitel I und II]  
