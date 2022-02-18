@@ -27,10 +27,11 @@
 14. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
 
 ### Literatur/Quellen
-**Allgemein**  
+**Allgemein/Mathematisch**  
 [L17] Nicholas Lanchier: Stochastic Modeling, Springer 2017  
 [S06] Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006  
 [H16] Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)  
+[H00] Frank den Hollander: Large Deviations, Fields Institute Monographs 2000  
 
 **Biologische Anwendungen**  
 [DM13] S. Dereich, P. Mörters: Emergence of Condensation in Kingman's Model of Selection and Mutation, Acta Applicandae Mathematicae 127(1O), 17–26 (2013) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/moerters.pdf))  
@@ -43,7 +44,4 @@
 [Klima] [Klimarekorde - Alles nur Zufall?](https://github.com/sgrosskinsky/Stochastik/blob/main/Klimarekorde.pdf)  
 
 **Percolation**  
-[G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)  
-
-**Mathematisch**  
-[H00] Frank den Hollander: Large Deviations, Fields Institute Monographs 2000
+[G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
