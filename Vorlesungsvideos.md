@@ -43,3 +43,4 @@ Habe leider in der ersten Hälfte vergessen die Kamera anzuschalten, in der Mitt
 * 27.01. https://uni-augsburg.zoom.us/rec/share/eZTwG8yPEEoCfm_Bt20cKyWgxagrwxsAn-prXowsTNJtASmGcGzGXmU25i41C9x1.IeOSaJBRNCFWFf1k
 * 01.02. https://uni-augsburg.zoom.us/rec/share/BPPULWI2KOr_gHVYNCpEZQrP68Ug1G7-NPjpml9TMZVTpEDMkYidcexqDC2WQEGM.ROG2RxvK62qQEF5O
 * 08.02. https://uni-augsburg.zoom.us/rec/share/H5Gd88B8wRM9bEcO5CmKedDnuAFY_-9YLJS_lQnQ2tBcbyOa461wYo-QnwM0d-La.gL08t0Lai5DD1-P_
+* 18.02. https://uni-augsburg.zoom.us/rec/share/CAvRftc7fPUWRldoY0FQGcLsXpL0Fyxved5tZ1JgqOfHXeuVVS2k3M-m0zu6CJp5.PifObDDVeTDbny9b
