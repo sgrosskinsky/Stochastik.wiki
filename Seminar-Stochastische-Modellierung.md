@@ -9,3 +9,9 @@ oder den Sozialwissenschaften (Verkehrsdynamik, soziale Netzwerke)
 Simulationen, Power-Law Verteilungen, Phasenübergänge, Multiskalenmodelle
 * Mathematische Grundlagen, z.B. Beschreibung von Markovprozessen durch
 Halbgruppen und Generatoren, Modelle von Zufallsgraphe
+
+### Literatur/Quellen
+* Nicholas Lanchier: Stochastic Modeling, Springer 2017
+* Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006
+* Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)
+* Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
