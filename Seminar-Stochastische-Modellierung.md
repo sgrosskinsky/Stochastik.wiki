@@ -25,6 +25,13 @@ Halbgruppen und Generatoren, Modelle von Zufallsgraphe
 
 [K78] J.F.C. Kingmanm: A Simple Model for the Balance between Selection and Mutation, Journal of Applied Probability 15(1), 1-12 (1978) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Kingman_3213231.pdf))
 
+**Ökonomische Anwendungen**
+
+[P19] O. Peters: The ergodicity problem in economics, Nature Physics 15, 1216–1221 (2019) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/OlePeters.pdf))
+
+[EE] [Ergodicity Economics](https://ergodicityeconomics.com/) 
+
+[GRW] [Geometric Random Walk Model](https://people.duke.edu/~rnau/411georw.htm)
 **Percolation**
 
 [G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
