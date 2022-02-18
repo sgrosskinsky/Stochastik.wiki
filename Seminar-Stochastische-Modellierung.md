@@ -6,22 +6,25 @@
 **Modelle aus der Biologie**
 1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
 2. Kondensation in Kingman's Model [DM13, K78]
-3. Branching Prozesse und Populationswachstum [L17, Kapitel 6]
+3. Branching Prozesse und Populationswachstum [L17, Kapitel 6], [H16, Auswahl aus Kapitel 3]
 4. Logistische Wachstumsprozesse [L17, Kapitel 11]
 
 **Modelle aus der Ökonomie/Sozialwissenschaft**  
 5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]  
-6. Statistik von Extremen [S06, Kapitel 1.8], [Klima]  
+6. Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6]  
 7. Polya Urnenmodelle [TBC]  
 
 **Modelle mit allgemeinen Anwendungsbereichen**  
 8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
 9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
 10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
+11. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]
+12. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]
 
 **Mathematische Konzepte**  
-11. Grosse Abweichungen [TBC]  
-12. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
+12. Große Abweichungen [H00, Kapitel I und II]  
+13. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
+14. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
 
 ### Literatur/Quellen
 **Allgemein**  
@@ -40,4 +43,7 @@
 [Klima] [Klimarekorde - Alles nur Zufall?](https://github.com/sgrosskinsky/Stochastik/blob/main/Klimarekorde.pdf)  
 
 **Percolation**  
-[G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
+[G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)  
+
+**Mathematisch**  
+[H00] Frank den Hollander: Large Deviations, Fields Institute Monographs 2000
