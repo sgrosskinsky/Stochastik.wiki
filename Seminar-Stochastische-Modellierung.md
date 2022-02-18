@@ -12,7 +12,7 @@
 **Modelle aus der Ökonomie/Sozialwissenschaft**  
 5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]  
 6. Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6]  
-7. Polya Urnenmodelle [TBC]  
+7. Polya Urnenmodelle [P07, Kapitel 1-4], [E23]  
 
 **Modelle mit allgemeinen Anwendungsbereichen**  
 8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
@@ -32,6 +32,8 @@
 [S06] Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006  
 [H16] Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)  
 [H00] Frank den Hollander: Large Deviations, Fields Institute Monographs 2000  
+[P07] Robin Peamantle: A survey of random processes with reinforcement, Probability Surveys 4, 1-79 (2007) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Peamantle.pdf))  
+[E23] F. Eggenberger, G. Polya: Über die Statistik verketteter Vorgänge, ZAMM 3, 279-289 (1923) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Polya.pdf))
 
 **Biologische Anwendungen**  
 [DM13] S. Dereich, P. Mörters: Emergence of Condensation in Kingman's Model of Selection and Mutation, Acta Applicandae Mathematicae 127(1O), 17–26 (2013) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/moerters.pdf))  
