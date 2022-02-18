@@ -11,7 +11,12 @@ Simulationen, Power-Law Verteilungen, Phasenübergänge, Multiskalenmodelle
 Halbgruppen und Generatoren, Modelle von Zufallsgraphe
 
 ### Literatur/Quellen
-* Nicholas Lanchier: Stochastic Modeling, Springer 2017
-* Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006
-* Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)
-* Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
+**Allgemein**
+
+[L17] Nicholas Lanchier: Stochastic Modeling, Springer 2017
+
+[S06] Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006
+
+[H16] Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)
+**Percolation**
+[G18] Geoffrey Grimmett: Probability on Graphs, CUP 2018 (online: http://www.statslab.cam.ac.uk/~grg/books/pgs.html)
