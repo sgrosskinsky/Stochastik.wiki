@@ -14,9 +14,17 @@ Halbgruppen und Generatoren, Modelle von Zufallsgraphe
 * Kondensation in Kingman's Model [DM13, K78]
 * Branching Prozesse und Populationswachstum [L17, Kapitel 6]
 * Logistische Wachstumsprozesse [L17, Kapitel 11]
+
+* Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]
+* Statistik von Extremen [S06, Kapitel 1.8], [Klima]
+* Polya Urnenmodelle [TBC]
+
 * Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]
 * Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]
-* Percolation: [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]
+* Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]
+* Grosse Abweichungen [TBC]
+
+* Simulation mit Python, C(++), Matlab [L17]
 
 ### Literatur/Quellen
 **Allgemein**
