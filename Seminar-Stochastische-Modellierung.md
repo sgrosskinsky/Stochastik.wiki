@@ -4,21 +4,21 @@
 
 ### Themen
 **Modelle aus der Biologie**
-1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]
-2. Kondensation in Kingman's Model [DM13, K78]
-3. Branching Prozesse und Populationswachstum [L17, Kapitel 6], [H16, Auswahl aus Kapitel 3]
-4. Logistische Wachstumsprozesse [L17, Kapitel 11]
+1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12] (Florian Niggl)  
+2. Kondensation in Kingman's Model [DM13, K78] (Luise Moser)  
+3. Branching Prozesse und Populationswachstum [L17, Kapitel 6], [H16, Auswahl aus Kapitel 3] (Marlene Besser)  
+4. Logistische Wachstumsprozesse [L17, Kapitel 11] (Gabriel Immerz)  
 
 **Modelle aus der Ökonomie/Sozialwissenschaft**  
-5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]  
-6. Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6]  
-7. Polya Urnenmodelle [P07, Kapitel 1-4], [E23]  
+5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19] (Leif Boolzen)  
+6. Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6] (Jonathan Thum)  
+7. Polya Urnenmodelle [P07, Kapitel 1-4], [E23] (Christian Kommegne)  
 
 **Modelle mit allgemeinen Anwendungsbereichen**  
 8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
-9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
-10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
-11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]  
+9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16] (Joshua Blank)  
+10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5] (Rafael Engel)  
+11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1] (Aykut Uzunoglu)  
 12. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
 
 **Mathematische Konzepte**  
