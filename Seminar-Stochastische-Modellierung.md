@@ -22,7 +22,7 @@
 12. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
 
 **Mathematische Konzepte**  
-13. Große Abweichungen [H00, Kapitel I und II]  
+13. Große Abweichungen [H00, Kapitel I und II] (Yvan Wabo)  
 14. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
 15. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
 
