@@ -19,7 +19,7 @@
 9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16] (Joshua Blank)  
 10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5] (Rafael Engel)  
 11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1] (Aykut Uzunoglu)  
-12. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
+12. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4] (Tim Bott)  
 13. Neuronale Netzwerke (Jan Schumacher)
 
 **Mathematische Konzepte**  
@@ -31,7 +31,7 @@
 **Allgemein/Mathematisch**  
 [L17] Nicholas Lanchier: Stochastic Modeling, Springer 2017  
 [S06] Didier Sornette: Critical Phenomena in Natural Sciences, Springer 2006  
-[H16] Remco van der Hofstad: Random Graphs & Complex Networks, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)  
+[H16] Remco van der Hofstad: Random Graphs & Complex Networks Volume 1, CUP 2016 (online: https://www.win.tue.nl/~rhofstad/NotesRGCN.html)  
 [H00] Frank den Hollander: Large Deviations, Fields Institute Monographs 2000  
 [P07] Robin Peamantle: A survey of random processes with reinforcement, Probability Surveys 4, 1-79 (2007) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Peamantle.pdf))  
 [E23] F. Eggenberger, G. Polya: Über die Statistik verketteter Vorgänge, ZAMM 3, 279-289 (1923) ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Polya.pdf))
