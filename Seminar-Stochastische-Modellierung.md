@@ -15,7 +15,7 @@
 7. Polya Urnenmodelle [P07, Kapitel 1-4], [E23] (Christian Kommegne)  
 
 **Modelle mit allgemeinen Anwendungsbereichen**  
-8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
+8. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15] (Otmane Oulmekki)  
 9. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16] (Joshua Blank)  
 10. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5] (Rafael Engel)  
 11. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1] (Aykut Uzunoglu)  
