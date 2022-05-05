@@ -1,3 +1,5 @@
+### Die Vorträge finden statt am Freitag 1. Juli in L3008 und am Samstag 2. Juli in L2004, jeweils von 9:00 bis 15:30.
+
 ### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik.pdf))
 
 ### Notizen aus der Vorbesprechung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
