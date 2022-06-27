@@ -32,7 +32,7 @@
 
 12:15    MITTAG
 
-13:00    Yvan Wabo: Große Abweichungen
+13:00    Yvan Wabo: Große Abweichungen  
 13:45    Jonathan Thum: Statistik von Extremen
 
 ### Themen
