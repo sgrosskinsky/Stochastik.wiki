@@ -6,18 +6,20 @@
 
 ### Termine
 **Freitag 1.7. (3008L)**
-9:00      Polya Urnenmodelle [P07, Kapitel 1-4], [E23] (Christian Kommegne)
-9:45      Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19] (Leif Boolzen)
+9:00     Christian Kommegne: Polya Urnenmodelle
+
+9:45     Leif Boolzen: Geometrischer Random Walk, Ergodizität von Aktienkursen
 
 10:30    PAUSE
 
-10:45    Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12] (Florian Niggl)
-11:30    Branching Prozesse und Populationswachstum [L17, Kapitel 6], [H16, Auswahl aus Kapitel 3] (Marlene Besser)
+10:45    Florian Niggl: Wright-Fisher Modell und Populationsgenetik
+
+11:30    Marlene Besser: Branching Prozesse und Populationswachstum
 
 12:15    MITTAG
 
-13:00    Logistische Wachstumsprozesse [L17, Kapitel 11] (Gabriel Immerz)
-13:45    Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16] (Joshua Blank)
+13:00    Gabriel Immerz: Logistische Wachstumsprozesse
+13:45    Joshua Blank: Interacting Particle Systems - Voter Modell
 
 **Samstag 2.7. (Seminarraum 2004L)**
 9:00      Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1] (Aykut Uzunoglu)
