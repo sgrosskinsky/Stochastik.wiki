@@ -6,34 +6,34 @@
 
 ### Termine
 **Freitag 1.7. (3008L)**
-9:00     Christian Kommegne: Polya Urnenmodelle
 
+9:00     Christian Kommegne: Polya Urnenmodelle  
 9:45     Leif Boolzen: Geometrischer Random Walk, Ergodizität von Aktienkursen
 
 10:30    PAUSE
 
-10:45    Florian Niggl: Wright-Fisher Modell und Populationsgenetik
-
+10:45    Florian Niggl: Wright-Fisher Modell und Populationsgenetik  
 11:30    Marlene Besser: Branching Prozesse und Populationswachstum
 
 12:15    MITTAG
 
-13:00    Gabriel Immerz: Logistische Wachstumsprozesse
+13:00    Gabriel Immerz: Logistische Wachstumsprozesse  
 13:45    Joshua Blank: Interacting Particle Systems - Voter Modell
 
 **Samstag 2.7. (Seminarraum 2004L)**
-9:00      Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1] (Aykut Uzunoglu)
-9:45      Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4] (Tim Bott)
+
+9:00     Aykut Uzunoglu: Einführung in Zufallsgraphen und komplexe Netzwerke  
+9:45     Tim Bott: Phasenübergang im Erdös-Reniy Graph
 
 10:30    PAUSE
 
-10:45    Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5] (Rafael Engel)
-11:30    Neuronale Netzwerke (Jan Schumacher)
+10:45    Rafael Engel: Percolation  
+11:30    Jan Schumacher: Neuronale Netzwerke
 
 12:15    MITTAG
 
-13:00    Große Abweichungen [H00, Kapitel I und II] (Yvan Wabo)
-13:45    Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6] (Jonathan Thum)
+13:00    Yvan Wabo: Große Abweichungen
+13:45    Jonathan Thum: Statistik von Extremen
 
 ### Themen
 **Modelle aus der Biologie**
