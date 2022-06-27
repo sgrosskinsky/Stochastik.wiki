@@ -4,6 +4,8 @@
 
 ### Notizen aus der Vorbesprechung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
 
+### Bewertungsformular [[pdf]](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Bewertung.pdf)
+
 ### Termine
 **Freitag 1.7. (3008L)**
 
