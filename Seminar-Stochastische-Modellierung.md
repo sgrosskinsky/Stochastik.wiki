@@ -30,12 +30,8 @@
 10:30    PAUSE
 
 10:45    Rafael Engel: Percolation  
-11:30    Jan Schumacher: Neuronale Netzwerke
-
-12:15    MITTAG
-
-13:00    Yvan Wabo: Große Abweichungen  
-13:45    Jonathan Thum: Statistik von Extremen
+11:30    Jan Schumacher: Neuronale Netzwerke  
+12:15    Yvan Wabo: Große Abweichungen  
 
 ### Themen
 **Modelle aus der Biologie**
