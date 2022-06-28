@@ -10,17 +10,13 @@
 **Freitag 1.7. (3008L)**
 
 9:00     Christian Kommegne: Polya Urnenmodelle  
-9:45     Leif Boolzen: Geometrischer Random Walk, Ergodizität von Aktienkursen
+9:45     Florian Niggl: Wright-Fisher Modell und Populationsgenetik  
 
 10:30    PAUSE
 
-10:45    Florian Niggl: Wright-Fisher Modell und Populationsgenetik  
-11:30    Marlene Besser: Branching Prozesse und Populationswachstum
-
-12:15    MITTAG
-
-13:00    Gabriel Immerz: Logistische Wachstumsprozesse  
-13:45    Joshua Blank: Interacting Particle Systems - Voter Modell
+10:45    Marlene Besser: Branching Prozesse und Populationswachstum  
+11:30    Gabriel Immerz: Logistische Wachstumsprozesse  
+12:15    Joshua Blank: Interacting Particle Systems - Voter Modell
 
 **Samstag 2.7. (Seminarraum 2004L)**
 
