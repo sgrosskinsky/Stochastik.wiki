@@ -1,4 +1,4 @@
-### Die Vorträge finden statt am Freitag 1. Juli in L3008 und am Samstag 2. Juli in L2004, jeweils von 9:00 bis 15:30.
+### Die Vorträge finden statt am Freitag 1. Juli in L3008 und am Samstag 2. Juli in L2004, jeweils von 9:00 bis 13:00 Uhr.
 
 ### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik.pdf))
 
@@ -15,8 +15,8 @@
 10:30    PAUSE
 
 10:45    Marlene Besser: Branching Prozesse und Populationswachstum  
-11:30    Gabriel Immerz: Logistische Wachstumsprozesse  
-12:15    Joshua Blank: Interacting Particle Systems - Voter Modell
+11:30    Joshua Blank: Interacting Particle Systems - Voter Modell  
+12:15    Gabriel Immerz: Logistische Wachstumsprozesse
 
 **Samstag 2.7. (Seminarraum 2004L)**
 
