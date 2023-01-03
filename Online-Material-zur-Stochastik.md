@@ -1,5 +1,3 @@
-# Herzlich Willkommen zum Stochastik Wiki!
-
 Hier stellen wir einige online Materialien für die Vorlesungen Einführung in die Stochastik (Stochastik I) und Stochastik für Lehramt Gymnasium an der Uni Augsburg zusammen.
 
 **Zur Geschichte der Erzeugung von Zufallszahlen mit Computern**
