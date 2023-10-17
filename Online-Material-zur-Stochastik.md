@@ -1,6 +1,7 @@
 Hier stellen wir einige online Materialien für die Vorlesungen Einführung in die Stochastik (Stochastik I) und Stochastik für Lehramt Gymnasium an der Uni Augsburg zusammen.
 
-**Python/Jupyter notebooks**
+**Online tools, Python, Jupyter notebooks**
+* [Geogebra Stochastik](https://www.geogebra.org/m/tsgbkv2E)
 * [Graphische Datenanalyse](../blob/main/Graphische_Datenanalyse.ipynb)
 
 **Zur Geschichte der Erzeugung von Zufallszahlen mit Computern**
