@@ -2,7 +2,7 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 
 **Online tools, Python, Jupyter notebooks**
 * [Geogebra Stochastik](https://www.geogebra.org/m/tsgbkv2E)
-* [Graphische Datenanalyse](../blob/main/Graphische_Datenanalyse.ipynb)
+* [Graphische Datenanalyse](../blob/main/Vorlesung/Graphische_Datenanalyse.ipynb)
 
 **Zur Geschichte der Erzeugung von Zufallszahlen mit Computern**
 * Video von Numberphile zu [Random Numbers](https://www.youtube.com/watch?v=SxP30euw3-0&t=290s)
