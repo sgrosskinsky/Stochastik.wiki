@@ -9,6 +9,11 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 * Wikipedia Seite zu [A Million Random Digits with 100,000 Normal Deviates](https://en.wikipedia.org/wiki/A_Million_Random_Digits_with_100,000_Normal_Deviates), Online version des Buches der [Rand Corporation](https://www.rand.org/pubs/monograph_reports/MR1418.html)
 * Geschichte der Stochastik [Wikipedia](https://de.wikipedia.org/wiki/Geschichte_der_Wahrscheinlichkeitsrechnung)
 
+**Zum Münzwurf**
+* Faire Münze landet mit ca. 51% Wahrscheinlichkeit auf der gleichen Seite! [Dynamical Bias in the Coin Toss](https://statweb.stanford.edu/~cgates/PERSI/papers/dyn_coin_07.pdf)
+* [Numberphile video with Persi Diaconis](https://www.youtube.com/watch?v=AYnJv68T3MM)
+* Same-side Bias wurde vor kurzem statistisch bestätigt [arXiv:2310.04153](https://arxiv.org/abs/2310.04153#), [coin tossing marathon video](https://www.youtube.com/watch?v=3xNg51mv-fk&t=4s)
+
 **Zur Bewertung von Risiken bei schlechter Datenlage**
 * [Der nukleare GAU ist wahrscheinlicher als gedacht](https://www.mpg.de/forschung/kernenergie-nuklearer-gau)
 * [Attribution Science: Linking Climate Change to Extreme Weather](https://news.climate.columbia.edu/2021/10/04/attribution-science-linking-climate-change-to-extreme-weather/)
