@@ -10,7 +10,7 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 * Geschichte der Stochastik [Wikipedia](https://de.wikipedia.org/wiki/Geschichte_der_Wahrscheinlichkeitsrechnung)
 
 **Zum Münzwurf**
-* [Artikel in der SZ](https://sz.de/1.6294424)
+* Artikel in der SZ[Kopf oder Zahl ist nicht fair](https://sz.de/1.6294424)
 * Faire Münze landet mit ca. 51% Wahrscheinlichkeit auf der gleichen Seite! [Dynamical Bias in the Coin Toss](https://statweb.stanford.edu/~cgates/PERSI/papers/dyn_coin_07.pdf)
 * [Numberphile video with Persi Diaconis](https://www.youtube.com/watch?v=AYnJv68T3MM)
 * Same-side Bias wurde vor kurzem statistisch bestätigt [arXiv:2310.04153](https://arxiv.org/abs/2310.04153#), [coin tossing marathon video](https://www.youtube.com/watch?v=3xNg51mv-fk&t=4s)
