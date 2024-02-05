@@ -33,6 +33,9 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 * Video von Vsauce zum [Galton Board](https://www.youtube.com/watch?v=UCmPmkHqHXk)
 * [Wikipedia Seite zu Monte-Carlo Simulation](https://de.wikipedia.org/wiki/Monte-Carlo-Simulation)
 
-**Statistik**
+**Statistik und Verschiedenes**
 * [German Tank Problem](https://de.wikipedia.org/wiki/German_tank_problem)
 * [ARTE Mathewelten](https://www.youtube.com/watch?v=-cfvaNQFozI&list=PLlQWnS27jXh-t3cHfH8oMr8R3-jMvZJn6) zum Benfordschen Gesetz
+* [ARTE Mathewelten](https://www.youtube.com/watch?v=I-FTa_-fwB0&list=PLlQWnS27jXh-t3cHfH8oMr8R3-jMvZJn6&index=12) zum Simpson Paradox
+* [ARTE Mathewelten](https://www.youtube.com/watch?v=CYQZ_GrJwLA&list=PLlQWnS27jXh-t3cHfH8oMr8R3-jMvZJn6&index=11) zum Ziegenproblem
+
