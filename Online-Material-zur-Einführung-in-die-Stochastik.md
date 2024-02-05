@@ -35,3 +35,4 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 
 **Statistik**
 * [German Tank Problem](https://de.wikipedia.org/wiki/German_tank_problem)
+* [ARTE Mathewelten](https://www.youtube.com/watch?v=-cfvaNQFozI&list=PLlQWnS27jXh-t3cHfH8oMr8R3-jMvZJn6) zum Benfordschen Gesetz
