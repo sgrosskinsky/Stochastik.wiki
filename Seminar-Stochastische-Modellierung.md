@@ -1,35 +1,10 @@
-### Die Vorträge finden statt am Freitag 1. Juli in L3008 und am Samstag 2. Juli in L2004, jeweils von 9:00 bis 13:00 Uhr.
-
 ### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik.pdf))
 
-### Notizen aus der Vorbesprechung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
+### Notizen zur Vorbesprechung ([2024 pdf]()) ([2022 pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
 
 ### Bewertungsformular [[pdf]](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Bewertung.pdf)
 
-### Termine
-**Freitag 1.7. (3008L)**
-
-9:00     Christian Kommegne: Polya Urnenmodelle  
-9:45     Florian Niggl: Wright-Fisher Modell und Populationsgenetik  
-
-10:30    PAUSE
-
-10:45    Marlene Besser: Branching Prozesse und Populationswachstum  
-11:30    Joshua Blank: Interacting Particle Systems - Voter Modell  
-12:15    Gabriel Immerz: Logistische Wachstumsprozesse
-
-**Samstag 2.7. (Seminarraum 2004L)**
-
-9:00     Aykut Uzunoglu: Einführung in Zufallsgraphen und komplexe Netzwerke  
-9:45     Tim Bott: Phasenübergang im Erdös-Reniy Graph
-
-10:30    PAUSE
-
-10:45    Rafael Engel: Percolation  
-11:30    Jan Schumacher: Neuronale Netzwerke  
-12:15    Yvan Wabo: Große Abweichungen  
-
-### Themen
+### Themen von 2022
 **Modelle aus der Biologie**
 1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12] (Florian Niggl)  
 2. Kondensation in Kingman's Model [DM13, K78] (Luise Moser)  
