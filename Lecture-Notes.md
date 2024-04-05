@@ -1,6 +1,6 @@
 ### Vorlesungen in Augsburg
 
-* Einführung in die Stochastik 2022/23: [Stochastik_Skript_2324]()
+* Einführung in die Stochastik 2022/23: [Stochastik_Skript_2324.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878692/Stochastik_Skript_2324.pdf)
 * Stochastik I/II in 2021/22: [MTH1150_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340136/MTH1150_2021.pdf)
 * Stochastik für Lehramt Gymnasium 2021/22: [MTH7910_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340141/MTH7910_2021.pdf)
 
@@ -15,4 +15,3 @@
 * MA933 - Stochastic Modelling and Random Processes: [notes_ma933_19.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340194/notes_ma933_19.pdf)
 * TCC course 2017 - Large-Scale Dynamics of Stochastic Particle Systems: [notes_tcc_17.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340181/notes_tcc_17.pdf)
 * MA4H3 - Interacting stochastic processes: [notes_ips_12.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340224/notes_ips_12.pdf)
-
