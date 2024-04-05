@@ -4,7 +4,8 @@
 
 ### Bewertungsformular [[pdf]](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Bewertung.pdf)
 
-Google Pagerank algorithm [pagerank.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878706/pagerank.pdf)
+Google Pagerank algorithm: S. Brin, L. Page, R. Motwami and T. Winograd, “The PageRank citation ranking: bringing
+order to the Web”, Stanford University Technical Report, 1998 [pagerank.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878706/pagerank.pdf)
 
 ### Themen von 2022
 **Modelle aus der Biologie**
