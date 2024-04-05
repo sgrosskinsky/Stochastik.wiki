@@ -4,6 +4,8 @@
 
 ### Bewertungsformular [[pdf]](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Bewertung.pdf)
 
+Google Pagerank algorithm [pagerank.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878706/pagerank.pdf)
+
 ### Themen von 2022
 **Modelle aus der Biologie**
 1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]  
