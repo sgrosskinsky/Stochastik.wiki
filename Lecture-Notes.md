@@ -1,5 +1,7 @@
 ### Vorlesungen in Augsburg
 
+* Stochastic Processes 2024: 
+[Stochastic_Processes.pdf](https://github.com/user-attachments/files/16453988/Stochastic_Processes.pdf)
 * Einführung in die Stochastik 2023/24: [Stochastik_Skript_2324.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878692/Stochastik_Skript_2324.pdf)
 * Stochastik I/II in 2021/22: [MTH1150_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340136/MTH1150_2021.pdf)
 * Stochastik für Lehramt Gymnasium 2021/22: [MTH7910_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340141/MTH7910_2021.pdf)
