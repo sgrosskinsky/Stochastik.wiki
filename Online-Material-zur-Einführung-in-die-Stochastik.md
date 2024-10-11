@@ -1,7 +1,7 @@
 Hier stellen wir einige online Materialien für die Vorlesungen Einführung in die Stochastik (Stochastik I) und Stochastik für Lehramt Gymnasium an der Uni Augsburg zusammen.
 
 **Online tools, Python, Jupyter notebooks**
-* [Geogebra Stochastik](https://www.geogebra.org/m/tsgbkv2E)
+* [Geogebra Stochastik](https://www.geogebra.org/m/tsgbkv2E), oder dort in der Suchleiste "Stochastik" eingeben
 * [Graphische Datenanalyse](../blob/main/Vorlesung/Graphische_Datenanalyse.ipynb)
 
 **Zur Geschichte der Erzeugung von Zufallszahlen mit Computern**
@@ -29,7 +29,6 @@ Hier stellen wir einige online Materialien für die Vorlesungen Einführung in d
 
 **GGZ und ZGS**
 * [90 Jahre Lindeberg-Methode](https://www.ruhr-uni-bochum.de/imperia/md/content/stochastik/lindeberg.pdf) von Peter Eichelsbacher und Matthias Löwe
-* [Applet zum zentralen Grenzwertsatz](http://195.134.76.37/applets/AppletCentralLimit/Appl_CentralLimit2.html)
 * Video von Vsauce zum [Galton Board](https://www.youtube.com/watch?v=UCmPmkHqHXk)
 * [Wikipedia Seite zu Monte-Carlo Simulation](https://de.wikipedia.org/wiki/Monte-Carlo-Simulation)
 
