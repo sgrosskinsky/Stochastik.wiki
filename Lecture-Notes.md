@@ -1,7 +1,8 @@
 ### Vorlesungen in Augsburg
 
 * Stochastic Models of Complex Systems 2024/25: [Complex_systems.pdf](https://github.com/user-attachments/files/19040166/Complex_systems.pdf)
-* Stochastic Processes 2024: [Stochastic_Processes.pdf](https://github.com/user-attachments/files/16453988/Stochastic_Processes.pdf)
+* Stochastic Processes 2024: [Stochastic_Processes_24.pdf](https://github.com/user-attachments/files/16453988/Stochastic_Processes.pdf)
+* Stochastic Processes 2025: [Stochastic_Processes_25.pdf](https://github.com/user-attachments/files/21769211/Stochastic_Processes_25.pdf)
 * Einführung in die Stochastik 2023/24: [Stochastik_Skript_2324.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878692/Stochastik_Skript_2324.pdf)
 * Stochastik I/II 2021/22: [MTH1150_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340136/MTH1150_2021.pdf)
 * Stochastik für Lehramt Gymnasium 2021/22: [MTH7910_2021.pdf](https://github.com/sgrosskinsky/Stochastik/files/10340141/MTH7910_2021.pdf)
