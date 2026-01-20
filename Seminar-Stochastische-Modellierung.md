@@ -1,4 +1,4 @@
-### Beschreibung ([pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar%20zur%20Stochastik_SS24.pdf))
+### Beschreibung ([pdf](https://github.com/user-attachments/files/24748598/Seminar.zur.Stochastik_SS26.pdf))
 
 ### Notizen zur Vorbesprechung ([2024 pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Vorbesprechung_SS24.pdf)) ([2022 pdf](https://github.com/sgrosskinsky/Stochastik/blob/main/Notes.pdf))
 
