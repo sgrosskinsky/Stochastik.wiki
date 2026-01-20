@@ -4,10 +4,6 @@
 
 ### Bewertungsformular [[pdf]](https://github.com/sgrosskinsky/Stochastik/blob/main/Seminar_Bewertung.pdf)
 
-**Google Pagerank algorithm**
-S. Brin, L. Page, R. Motwami and T. Winograd, “The PageRank citation ranking: bringing
-order to the Web”, Stanford University Technical Report, 1998 [pagerank.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878706/pagerank.pdf)
-
 ### Themen
 **Modelle aus der Biologie**
 1. Wright-Fisher Modell und Populationsgenetik [L17, Kapitel 12]  
