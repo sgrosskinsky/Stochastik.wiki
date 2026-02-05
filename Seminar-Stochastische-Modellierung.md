@@ -15,20 +15,21 @@
 5. Geometrischer Random Walk, Ergodizität von Aktienkursen [GRW, EE, P19]  
 6. Statistik von Extremen [S06, Kapitel 1.8], [Klima], [H16, Kapitel 2.6]  
 7. Polya Urnenmodelle [P07, Kapitel 1-4], [E23]  
-8. Google Pagerank algorithm. S. Brin, L. Page, R. Motwami and T. Winograd, “The PageRank citation ranking: bringing
+8. Nichtlineare Urnenmodelle und Wohlstandsverteiltung [Gottfried.pdf](https://github.com/user-attachments/files/25098708/sn-article.pdf)  
+9. Google Pagerank algorithm. S. Brin, L. Page, R. Motwami and T. Winograd, “The PageRank citation ranking: bringing
 order to the Web”, Stanford University Technical Report, 1998 [pagerank.pdf](https://github.com/sgrosskinsky/Stochastik/files/14878706/pagerank.pdf)  
 
 **Modelle mit allgemeinen Anwendungsbereichen**  
-9. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
-10. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
-11. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
-12. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]  
-13. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
+10. Interacting Particle Systems - Kontaktprozess [L17, Kapitel 14/15]  
+11. Interacting Particle Systems - Voter Modell [L17, Kapitel 14/16]  
+12. Percolation [L17, Kapitel 13], Auswahl aus [G18, Kapitel 3-5]  
+13. Einführung in Zufallsgraphen und komplexe Netzwerke [H16, Kapitel 1]  
+14. Phasenübergang im Erdös-Reniy Graph [H16, Auswahl aus Kapitel 4]  
 
 **Mathematische Konzepte**  
-14. Große Abweichungen [H00, Kapitel I und II]  
-15. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
-16. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
+15. Große Abweichungen [H00, Kapitel I und II]  
+16. Anwendungen von Großen Abweichungen in der Statistik [H00, Kapitel VI]  
+17. Simulation/Simulationsmethoden z.B. mit Python, C(++) oder Matlab [L17]  
 
 ### Literatur/Quellen
 **Allgemein/Mathematisch**  
